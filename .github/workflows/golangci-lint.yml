@@ -15,17 +15,19 @@ jobs:
     name: lint
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/setup-go@v5
+      - uses: actions/setup-go@v5.6.0
         with:
           go-version: '1.22'
           cache: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4.4.0
+        with:
+          persist-credentials: false
       - name: Install CGO dependencies
         run: |
           sudo apt-get update
           sudo apt-get install -y build-essential pkg-config gcc g++ libusb-1.0-0-dev libudev-dev libhidapi-dev
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v9.3.0
         env:
           CGO_ENABLED: 1
         with:

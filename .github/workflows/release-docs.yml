@@ -5,21 +5,26 @@ on:
     tags:
       - "*"
 
+permissions:
+  # Push the built book to the gh-pages branch
+  contents: write
+
 jobs:
   build-docs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.4.0
         with:
           fetch-depth: 0
           submodules: true
+          persist-credentials: false
       - name: Build Docs
         run: |
           sudo apt-get update && sudo apt-get install -y libudev-dev
           make docs-build
       - name: Deploy
-        uses: peaceiris/actions-gh-pages@v4
+        uses: peaceiris/actions-gh-pages@v4.1.0
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./docs/book/book

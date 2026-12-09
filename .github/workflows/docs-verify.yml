@@ -2,16 +2,20 @@ name: docs-verify
 
 on: [pull_request]
 
+permissions:
+  contents: read
+
 jobs:
   verify-docs:
     runs-on: ubuntu-latest
     name: Verify Docs
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v4.4.0
       with:
         fetch-depth: 2
         submodules: true
+        persist-credentials: false
     - name: Verify Docs
       run: |
         sudo apt-get update && sudo apt-get install -y libudev-dev

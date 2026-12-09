@@ -83,6 +83,15 @@ make build
 
 Once a PR has been created it will be reviewed by one of the maintainers of kconnect.
 
+### Changing a workflow
+
+The actions used in `.github/workflows` are locked in `.github/workflows/actions.lock`, GitHub's [workflow dependency lockfile](https://docs.github.com/en/actions/concepts/security/workflow-dependency-lockfiles). When you add or change a `uses:` line, regenerate it at the repository root with the `gh actions-lock` GitHub CLI extension ([how-to](https://docs.github.com/en/actions/how-tos/secure-your-work/lock-workflow-dependencies)) and commit it with your change. Do not edit the file by hand.
+
+```bash
+gh extension install github/gh-actions-lock
+gh actions-lock
+```
+
 ## Getting help
 
 If you have other questions about this project, please open an issue. To reach the Fidelity OSPO directly, please email [opensource@fmr.com](mailto:opensource@fmr.com).
