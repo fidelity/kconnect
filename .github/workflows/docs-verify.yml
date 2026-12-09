@@ -2,6 +2,9 @@ name: docs-verify
 
 on: [pull_request]
 
+permissions:
+  contents: read
+
 jobs:
   verify-docs:
     runs-on: ubuntu-latest
@@ -12,6 +15,7 @@ jobs:
       with:
         fetch-depth: 2
         submodules: true
+        persist-credentials: false
     - name: Verify Docs
       run: |
         sudo apt-get update && sudo apt-get install -y libudev-dev

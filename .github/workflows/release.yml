@@ -20,6 +20,7 @@ jobs:
               with:
                   fetch-depth: 0
                   submodules: true
+                  persist-credentials: false
             - name: Set up QEMU
               uses: docker/setup-qemu-action@v3
             - name: Set up Go

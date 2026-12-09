@@ -14,6 +14,11 @@ on:
   schedule:
     - cron: '0 20 * * 5'
 
+permissions:
+  contents: read
+  # Upload the CodeQL results to code scanning
+  security-events: write
+
 jobs:
   analyze:
     name: Analyze
@@ -36,6 +41,7 @@ jobs:
         # a pull request then we can checkout the head.
         fetch-depth: 2
         submodules: true
+        persist-credentials: false
 
     # If this run was triggered by a pull request event, then checkout
     # the head of the pull request instead of the merge commit.

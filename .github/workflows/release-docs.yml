@@ -5,6 +5,10 @@ on:
     tags:
       - "*"
 
+permissions:
+  # Push the built book to the gh-pages branch
+  contents: write
+
 jobs:
   build-docs:
     runs-on: ubuntu-latest
@@ -14,6 +18,7 @@ jobs:
         with:
           fetch-depth: 0
           submodules: true
+          persist-credentials: false
       - name: Build Docs
         run: |
           sudo apt-get update && sudo apt-get install -y libudev-dev

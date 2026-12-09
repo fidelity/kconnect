@@ -11,6 +11,9 @@ on:
       - synchronize
       - reopened
 
+permissions:
+  pull-requests: read
+
 jobs:
   titlecheck:
     name: PR title follows conventional commit
