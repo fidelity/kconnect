@@ -21,7 +21,7 @@ Based on the authentication mechanism chosen the CLI will discover Kubernetes cl
 - Generate a kubeconfig for a cluster
 - Query history of connected servers
 - Regenerate the kubeconfig from your history by using an id or an alias
-- Import defaults values for your company
+- Import default values for your company
 
 ## Documentation
 
