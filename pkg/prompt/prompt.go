@@ -85,7 +85,7 @@ func InputAndSet(cfg config.ConfigurationSet, name, message string, required boo
 }
 
 // InputSensitiveAndSet will resolve and set a configuration item by asking the user to enter
-// a value but it won't show the value eneterd
+// a value but it won't show the value entered
 func InputSensitiveAndSet(cfg config.ConfigurationSet, name, message string, required bool) error {
 	if cfg.ExistsWithValue(name) {
 		return nil

@@ -75,7 +75,7 @@ func (p *rancherClusterProvider) Discover(ctx context.Context, input *discovery.
 }
 
 func (p *rancherClusterProvider) listClusters() ([]*discovery.Cluster, error) {
-	p.logger.Debug("listing clusters using rancker api")
+	p.logger.Debug("listing clusters using rancher api")
 
 	clusters := []*discovery.Cluster{}
 

@@ -100,7 +100,7 @@ func (a *App) getHistoryEntry(params *ConnectToInput) (*historyv1alpha.HistoryEn
 	if idOrAliasORPosition == "" {
 		entry, err := a.getInteractive(params)
 		if err != nil {
-			return nil, fmt.Errorf("getting history interactivly: %w", err)
+			return nil, fmt.Errorf("getting history interactively: %w", err)
 		}
 
 		return entry, nil
@@ -157,7 +157,7 @@ func (a *App) getInteractive(params *ConnectToInput) (*historyv1alpha.HistoryEnt
 
 	options, err := a.generateOptions(params, entries)
 	if err != nil {
-		return nil, fmt.Errorf("getting history entrie options: %w", err)
+		return nil, fmt.Errorf("getting history entry options: %w", err)
 	}
 
 	selectedEntryString, err := prompt.Choose("history-entry", "Select a history entry", true, prompt.OptionsFromStringSlice(options))

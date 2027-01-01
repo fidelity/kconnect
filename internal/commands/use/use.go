@@ -53,7 +53,7 @@ provider, prompting the user to enter or choose connection settings appropriate
 to the provider and a target cluster once connected.
 `
 	longDescProviderHead = `
-Connect to %s via the configured identify provider, prompting the user to enter
+Connect to %s via the configured identity provider, prompting the user to enter
 or choose connection settings and a target cluster once connected.
 `
 	longDescBody = `
@@ -304,7 +304,7 @@ func setupIdpProtocol(cmd *cobra.Command, args []string, params *app.UseInput) e
 
 	idProviderCfg, err := idProviderReg.ConfigurationItemsFunc(params.DiscoveryProvider)
 	if err != nil {
-		return fmt.Errorf("getting config itemsd for %s: %w", idProviderReg.Name, err)
+		return fmt.Errorf("getting config items for %s: %w", idProviderReg.Name, err)
 	}
 
 	if err := params.ConfigSet.AddSet(idProviderCfg); err != nil {

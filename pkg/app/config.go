@@ -177,7 +177,7 @@ type HistoryQueryConfig struct {
 }
 
 func AddHistoryQueryConfig(cs config.ConfigurationSet) error {
-	if _, err := cs.String("filter", "", "filter to apply to import. Can specify multiple filters by using commas, and supports wilcards (*)"); err != nil {
+	if _, err := cs.String("filter", "", "filter to apply to import. Can specify multiple filters by using commas, and supports wildcards (*)"); err != nil {
 		return fmt.Errorf("adding filter config: %w", err)
 	}
 
@@ -245,7 +245,7 @@ func AddHistoryExportConfig(cs config.ConfigurationSet) error {
 		return fmt.Errorf("adding file short: %w", err)
 	}
 
-	if _, err := cs.String("filter", "", "filter to apply to import. Can specify multiple filters by using commas, and supports wilcards (*)"); err != nil {
+	if _, err := cs.String("filter", "", "filter to apply to import. Can specify multiple filters by using commas, and supports wildcards (*)"); err != nil {
 		return fmt.Errorf("adding filter config: %w", err)
 	}
 
@@ -262,7 +262,7 @@ type HistoryRemoveConfig struct {
 }
 
 func AddHistoryRemoveConfig(cs config.ConfigurationSet) error {
-	if _, err := cs.String("filter", "", "filter to apply to import. Can specify multiple filters by using commas, and supports wilcards (*)"); err != nil {
+	if _, err := cs.String("filter", "", "filter to apply to import. Can specify multiple filters by using commas, and supports wildcards (*)"); err != nil {
 		return fmt.Errorf("adding filter config: %w", err)
 	}
 

@@ -90,7 +90,7 @@ type HistoryReference struct {
 	EntryID string
 }
 
-var ErrNoHistoryExtension = errors.New("no kconnext history extension found")
+var ErrNoHistoryExtension = errors.New("no kconnect history extension found")
 
 var ignoreFlags = map[string]struct{}{
 	"profile": {},

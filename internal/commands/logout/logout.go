@@ -111,7 +111,7 @@ func addConfig(cs config.ConfigurationSet) error {
 		return fmt.Errorf("adding all short flag: %w", err)
 	}
 
-	if _, err := cs.String("alias", "", "comma delimited list of aliass"); err != nil {
+	if _, err := cs.String("alias", "", "comma delimited list of aliases"); err != nil {
 		return fmt.Errorf("adding alias config: %w", err)
 	}
 

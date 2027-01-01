@@ -32,7 +32,7 @@ kconnect history export [flags]
 
 ```bash
   -f, --file string     file to import
-      --filter string   filter to apply to import. Can specify multiple filters by using commas, and supports wilcards (*)
+      --filter string   filter to apply to import. Can specify multiple filters by using commas, and supports wildcards (*)
   -h, --help            help for export
       --set string      fields to set
 ```

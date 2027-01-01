@@ -122,7 +122,7 @@ func (a *App) AliasAdd(ctx context.Context, input *AliasAddInput) error {
 		return fmt.Errorf("updating history entry with alias: %w", err)
 	}
 
-	zap.S().Info("aliases added to histiry entry")
+	zap.S().Info("aliases added to history entry")
 
 	return nil
 }

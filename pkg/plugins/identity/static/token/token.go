@@ -102,7 +102,7 @@ func (p *staticTokenIdentityProvider) validateConfig(cfg *providerConfig) error 
 
 func (p *staticTokenIdentityProvider) resolveConfig(cfg config.ConfigurationSet) error {
 	if !p.interactive {
-		p.logger.Debug("skipping configuration resolution as runnning non-interactive")
+		p.logger.Debug("skipping configuration resolution as running non-interactive")
 	}
 
 	if err := prompt.InputAndSet(cfg, tokenConfigItem, "Enter authentication token", true); err != nil {

@@ -23,7 +23,7 @@ kconnect alias remove [flags]
   # Remove an alias using the alias name
   kconnect alias remove --alias dev-bu-1
 
-  # Remove an alias using a histiry entry id
+  # Remove an alias using a history entry id
   kconnect alias remove --id 01EMEM5DB60TMX7D8SS2JCX3MT
 
   # Remove all aliases
@@ -41,7 +41,7 @@ kconnect alias remove [flags]
 
 ```bash
       --alias string   Alias name for a history entry
-      --all            Remove all aliases from the histiry entries
+      --all            Remove all aliases from the history entries
   -h, --help           help for remove
       --id string      Id for a history entry
 ```

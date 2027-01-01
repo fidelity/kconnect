@@ -37,7 +37,7 @@ kconnect history rm [flags]
 
 ```bash
       --all             remove all entries
-      --filter string   filter to apply to import. Can specify multiple filters by using commas, and supports wilcards (*)
+      --filter string   filter to apply to import. Can specify multiple filters by using commas, and supports wildcards (*)
   -h, --help            help for rm
 ```
 

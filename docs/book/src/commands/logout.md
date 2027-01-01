@@ -17,7 +17,7 @@ kconnect logout [flags]
 ### Options
 
 ```bash
-      --alias string              comma delimited list of aliass
+      --alias string              comma delimited list of aliases
   -a, --all                       Logs out of all clusters
   -h, --help                      help for logout
       --history-location string   Location of where the history is stored. (default "$HOME/.kconnect/history.yaml")
