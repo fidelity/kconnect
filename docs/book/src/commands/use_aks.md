@@ -5,7 +5,7 @@ Connect to the aks cluster provider and choose a cluster.
 ### Synopsis
 
 
-Connect to aks via the configured identify provider, prompting the user to enter
+Connect to aks via the configured identity provider, prompting the user to enter
 or choose connection settings and a target cluster once connected.
 
 The kconnect tool generates a kubectl configuration context with a fresh access
@@ -52,7 +52,7 @@ kconnect use aks [flags]
 
 ```bash
       --admin                      Generate admin user kubeconfig
-  -a, --alias string               Friendly name to give to give the connection
+  -a, --alias string               Friendly name to give the connection
       --azure-env string           The Azure environment the clusters are in. Possible values: public,china,usgov,stack (default "public")
   -c, --cluster-id string          Id of the cluster to use.
       --cluster-name string        The name of the AKS cluster

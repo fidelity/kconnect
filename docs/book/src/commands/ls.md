@@ -51,7 +51,7 @@ kconnect ls [flags]
 ### Options
 
 ```bash
-      --filter string             filter to apply to import. Can specify multiple filters by using commas, and supports wilcards (*)
+      --filter string             filter to apply to import. Can specify multiple filters by using commas, and supports wildcards (*)
   -h, --help                      help for ls
       --history-location string   Location of where the history is stored. (default "$HOME/.kconnect/history.yaml")
   -k, --kubeconfig string         Location of the kubeconfig to use. (default "$HOME/.kube/config")

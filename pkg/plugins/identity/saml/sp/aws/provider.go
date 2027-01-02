@@ -183,7 +183,7 @@ func (p *ServiceProvider) Validate(configItems kcfg.ConfigurationSet) error {
 	cfg := &awsProviderConfig{}
 
 	if err := kcfg.Unmarshall(configItems, cfg); err != nil {
-		return fmt.Errorf("unmarshlling config set: %w", err)
+		return fmt.Errorf("unmarshalling config set: %w", err)
 	}
 
 	validate := validator.New()

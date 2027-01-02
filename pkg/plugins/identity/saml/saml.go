@@ -209,7 +209,7 @@ func (p *samlIdentityProvider) resolveConfig(cfg config.ConfigurationSet) error 
 			return fmt.Errorf("resolving flags: %w", err)
 		}
 	} else {
-		p.logger.Debug("skipping configuration resolution as runnning non-interactive")
+		p.logger.Debug("skipping configuration resolution as running non-interactive")
 	}
 
 	return nil

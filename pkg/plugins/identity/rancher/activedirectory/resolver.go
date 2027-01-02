@@ -27,7 +27,7 @@ import (
 
 func (p *radIdentityProvider) resolveConfig(cfg config.ConfigurationSet) error {
 	if !p.interactive {
-		p.logger.Debug("skipping configuration resolution as runnning non-interactive")
+		p.logger.Debug("skipping configuration resolution as running non-interactive")
 		return nil
 	}
 

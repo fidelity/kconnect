@@ -74,7 +74,7 @@ func (p *jsonObjectPrinter) Print(in any, writer io.Writer) error {
 
 	data, err := json.Marshal(in)
 	if err != nil {
-		return fmt.Errorf("marshing object as json: %w", err)
+		return fmt.Errorf("marshalling object as json: %w", err)
 	}
 
 	_, err = writer.Write(data)
@@ -94,7 +94,7 @@ func (p *yamlObjectPrinter) Print(in any, writer io.Writer) error {
 
 	data, err := yaml.Marshal(in)
 	if err != nil {
-		return fmt.Errorf("marshing object as yaml: %w", err)
+		return fmt.Errorf("marshalling object as yaml: %w", err)
 	}
 
 	_, err = writer.Write(data)

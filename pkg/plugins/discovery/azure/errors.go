@@ -19,7 +19,7 @@ package azure
 import "errors"
 
 var (
-	ErrUnsupportedIdentity  = errors.New("unsupported identity, oidc.Identity orazure.AuthorizerIdentity required")
+	ErrUnsupportedIdentity  = errors.New("unsupported identity, oidc.Identity or azure.AuthorizerIdentity required")
 	ErrNoKubeconfigs        = errors.New("no kubeconfigs available for the managed cluster")
 	ErrNoSubscriptions      = errors.New("no subscriptions found")
 	ErrSubscriptionNameOrID = errors.New("subscription name and id cannot be both supplied")

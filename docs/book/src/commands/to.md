@@ -19,7 +19,7 @@ connection history entry, or LAST~N for the Nth previous entry.
 Although kconnect does not save the user's password in the connection history,
 the user can avoid having to enter their password interactively by setting the
 KCONNECT_PASSWORD environment variable or the --password command-line flag.
-Otherwise kconnect will promot the user to enter their password.
+Otherwise kconnect will prompt the user to enter their password.
 
 
 ```bash

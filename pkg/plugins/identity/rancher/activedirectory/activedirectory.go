@@ -107,7 +107,7 @@ func (p *radIdentityProvider) Authenticate(ctx context.Context, input *identity.
 
 	resolver, err := rancher.NewStaticEndpointsResolver(cfg.APIEndpoint)
 	if err != nil {
-		return nil, fmt.Errorf("vreating endpoint resolver: %w", err)
+		return nil, fmt.Errorf("creating endpoint resolver: %w", err)
 	}
 
 	loginRequest := &loginRequest{

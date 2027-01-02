@@ -44,7 +44,7 @@ the user's connection history.
   # Remove an alias using the alias name
   {{.CommandPath}} alias remove --alias dev-bu-1
 
-  # Remove an alias using a histiry entry id
+  # Remove an alias using a history entry id
   {{.CommandPath}} alias remove --id 01EMEM5DB60TMX7D8SS2JCX3MT
 
   # Remove all aliases
@@ -131,7 +131,7 @@ func addConfigRemove(cs config.ConfigurationSet) error {
 		return fmt.Errorf("adding history identifier config: %w", err)
 	}
 
-	if _, err := cs.Bool("all", false, "Remove all aliases from the histiry entries"); err != nil {
+	if _, err := cs.Bool("all", false, "Remove all aliases from the history entries"); err != nil {
 		return fmt.Errorf("adding all config item: %w", err)
 	}
 
